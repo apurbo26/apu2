@@ -1,13 +1,9 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 02:00 AM 29-11-2026
+# Last Update: 02:15 AM 29-11-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
-#EXTINF:-1 tvg-id="tapmad-20267" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956780201020x576.jpg" group-title="Football", Al-Ahli vs Al-Taawoun - MATCHDAY 13 - Saudi Pro League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-20253" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956806011020x576.jpg" group-title="Football", Elche vs Atletico Madrid - MATCHDAY 14 - LaLiga 2026/27
-https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-19982" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956019711020x576.jpg" group-title="Football", Le Havre vs Strasbourg - MATCHDAY 12 - French Ligue 1 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-19981" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956017261020x576.jpg" group-title="Football", Nice vs Troyes - MATCHDAY 12 - French Ligue 1 2026/27
@@ -16,6 +12,8 @@ https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15f
 https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-19979" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17955987941020x576.jpg" group-title="Football", PSG vs Lorient - MATCHDAY 12 - French Ligue 1 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20254" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956821941020x576.jpg" group-title="Football", Real Madrid vs Alaves - MATCHDAY 14 - LaLiga 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8
 #EXTINF:-1 tvg-id="Xi_Ga5oBNnOkwJLWkhKP" tvg-name="Somoy TV" tvg-logo="https://assets-prod.services.toffeelive.com/Xi_Ga5oBNnOkwJLWkhKP/posters/ef2899d5-1ae0-4fee-aee5-45f9b0b3ba80.png" group-title="Toffee",Somoy TV
 https://prod-linear-media.toffeelive.com/cdn/live/somoy_tv/playlist.m3u8?edge-cache-token=Expires=1795899626~Starts=1795896026~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMWY1YzdmNDItZWJkMi00ZmUwLWJlYWItNWM5ZTIzMDc3ZmI1In0~Signature=CIZR-L4uh4JPfsRkQaiMFZV0qfgmohPA9mT9AsrLpIP4vTA6ncSuRBbvloMrsEILkjJLMHpnasOy9woUWxL-CQ
 #EXTINF:-1 tvg-id="kK2aX5UBrjBfS2_RBcKf" tvg-name="Zee Bangla" tvg-logo="https://assets-prod.services.toffeelive.com/kK2aX5UBrjBfS2_RBcKf/posters/ba5dd8dc-4f87-414a-b57f-c9ecdeda5253.png" group-title="Toffee",Zee Bangla
@@ -1849,4 +1847,4 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 01:50:26 AM 29-11-2026
+# last_update: 02:20:34 AM 29-11-2026

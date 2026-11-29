@@ -5,7 +5,8 @@ $m3u_urls = [
     'https://raw.githubusercontent.com/apurbo26/toffee/refs/heads/main/toffee_playlist.m3u',
     'https://m3u.ch/pl/db2d78197a1fe0e22f553110367e07e5_b016f8a0a7726cc83318ddeb9a20e1d5.m3u',
     'https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.m3u',
-    'https://raw.githubusercontent.com/srhady/SonyLiv/refs/heads/main/sonyliv_playlist.m3u'
+    'https://raw.githubusercontent.com/srhady/SonyLiv/refs/heads/main/sonyliv_playlist.m3u',
+    'https://raw.githubusercontent.com/srhady/sonyliv_X_prime/refs/heads/main/live.m3u'
 ];
 
 $output_file = 'playlist.m3u';

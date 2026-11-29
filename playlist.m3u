@@ -1,6 +1,6 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 07:00 AM 29-11-2026
+# Last Update: 07:15 AM 29-11-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
@@ -8,10 +8,8 @@
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-19066" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17948150491020x576.jpg" group-title="Cricket", New Zealand vs India - 2nd Test - India Tour of New Zealand 2026 - Server 2
 https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8
-#EXTINF:-1 tvg-id="tapmad-20536" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17958898591020x576.jpg" group-title="Racing", GTWCA - Race 2 - Adelaide, Australia - Race 2 - GT World Challenge EU & Asia 2026
-https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-20539" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17958902481020x576.jpg" group-title="Racing", GT1 Race Club - Race 3 - Adelaide, Australia - Race 3 - GT World Challenge EU & Asia 2026
-https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-19216" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17957621251020x576.jpg" group-title="Cricket", Brisbane Heat vs Perth Scorchers - Group Stage - Women's Big Bash League 2026
+https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
 #EXTINF:-1 tvg-id="Xi_Ga5oBNnOkwJLWkhKP" tvg-name="Somoy TV" tvg-logo="https://assets-prod.services.toffeelive.com/Xi_Ga5oBNnOkwJLWkhKP/posters/ef2899d5-1ae0-4fee-aee5-45f9b0b3ba80.png" group-title="Toffee",Somoy TV
 https://prod-linear-media.toffeelive.com/cdn/live/somoy_tv/playlist.m3u8?edge-cache-token=Expires=1795917626~Starts=1795914026~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMWY1YzdmNDItZWJkMi00ZmUwLWJlYWItNWM5ZTIzMDc3ZmI1In0~Signature=i4YbjzL2YMgPyzqXLv8vlyam7Bnx-_Zu2yx33OZbBlvLM0IQV2VjpWwb1RKDWXDInzFXr4Ap8Pu4J1JX0MkLCA
 #EXTINF:-1 tvg-id="kK2aX5UBrjBfS2_RBcKf" tvg-name="Zee Bangla" tvg-logo="https://assets-prod.services.toffeelive.com/kK2aX5UBrjBfS2_RBcKf/posters/ba5dd8dc-4f87-414a-b57f-c9ecdeda5253.png" group-title="Toffee",Zee Bangla
@@ -1857,6 +1855,8 @@ https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/3e2jwzli
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 06:50:28 AM 29-11-2026
+# last_update: 07:20:26 AM 29-11-2026
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029986/1795622273055554_DP_World_Tour_BMW_PGA_day4_landscape_thumb.jpg" group-title="Live Sports",BMW Australian PGA Championship - Day 4 - DP World Tour
+https://sonydaimenew.akamaized.net/hls/live/2120304/Golf_BMW2811/ENG/master.m3u8?hdnea=exp=1795965186~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6ff5022463359fda88c68e669cb0c141d70b0c9076f3cbc1fc6dd170e758372f
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="Live Sports",2nd Test - Day 3 - India Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1795963428~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=425cf9cd7f8bd4f5af1f471691d83dd5f8f3a494e4deff764e5cb3a45afac84d
+https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1795965186~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6ff5022463359fda88c68e669cb0c141d70b0c9076f3cbc1fc6dd170e758372f

@@ -1,9 +1,13 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 06:30 PM 29-11-2026
+# Last Update: 06:45 PM 29-11-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
+#EXTINF:-1 tvg-id="tapmad-20255" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956822691020x576.jpg" group-title="Football", Valencia vs Osasuna - MATCHDAY 14 - LaLiga 2026/27 - Server 1
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20255" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956822691020x576.jpg" group-title="Football", Valencia vs Osasuna - MATCHDAY 14 - LaLiga 2026/27 - Server 2
+https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
 #EXTINF:-1 tvg-id="Xi_Ga5oBNnOkwJLWkhKP" tvg-name="Somoy TV" tvg-logo="https://assets-prod.services.toffeelive.com/Xi_Ga5oBNnOkwJLWkhKP/posters/ef2899d5-1ae0-4fee-aee5-45f9b0b3ba80.png" group-title="Toffee",Somoy TV
 https://prod-linear-media.toffeelive.com/cdn/live/somoy_tv/playlist.m3u8?edge-cache-token=Expires=1795959024~Starts=1795955424~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMWY1YzdmNDItZWJkMi00ZmUwLWJlYWItNWM5ZTIzMDc3ZmI1In0~Signature=YX69BgI6Qql7tpR8dP3iZWxXICEzhHfUOEjfut7uM24n_UxyXXlEA_VyxTpfCi_arvftYEhF85z3Qrd8nbDqAA
 #EXTINF:-1 tvg-id="kK2aX5UBrjBfS2_RBcKf" tvg-name="Zee Bangla" tvg-logo="https://assets-prod.services.toffeelive.com/kK2aX5UBrjBfS2_RBcKf/posters/ba5dd8dc-4f87-414a-b57f-c9ecdeda5253.png" group-title="Toffee",Zee Bangla
@@ -1831,6 +1835,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xnbxqhbwxy/out/v1
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 06:20:30 PM 29-11-2026
+# last_update: 06:50:28 PM 29-11-2026
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029519/1795048986000601_ISL26_FC_GOA_vs_Kerala_Blasters_landscape_thumb.jpg" group-title="Live Sports",FC Goa vs Kerala Blasters FC - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120299/Footlive2911/ENG/master.m3u8?hdnea=exp=1796004829~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=2249ef790bc7b75c1bd296c808470a05276002f5a6645a0eee66e6e08cbaf5f0
+https://sonydaimenew.akamaized.net/hls/live/2120299/Footlive2911/ENG/master.m3u8?hdnea=exp=1796006511~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=182a28b4d7702f9653dc642f6951eea13b92aa896ebcd4d33ba8eec798e892c1

@@ -1,9 +1,13 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 01:30 AM 01-12-2026
+# Last Update: 01:45 AM 01-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
+#EXTINF:-1 tvg-id="tapmad-20259" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956826581020x576.jpg" group-title="Football", Espanyol vs Getafe - MATCHDAY 14 - LaLiga 2026/27 - Server 1
+https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20259" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956826581020x576.jpg" group-title="Football", Espanyol vs Getafe - MATCHDAY 14 - LaLiga 2026/27 - Server 2
+https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
 #EXTINF:-1 tvg-id="Xi_Ga5oBNnOkwJLWkhKP" tvg-name="Somoy TV" tvg-logo="https://assets-prod.services.toffeelive.com/Xi_Ga5oBNnOkwJLWkhKP/posters/ef2899d5-1ae0-4fee-aee5-45f9b0b3ba80.png" group-title="Toffee",Somoy TV
 https://prod-linear-media.toffeelive.com/cdn/live/somoy_tv/playlist.m3u8?edge-cache-token=Expires=1796070626~Starts=1796067026~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMWY1YzdmNDItZWJkMi00ZmUwLWJlYWItNWM5ZTIzMDc3ZmI1In0~Signature=pN_RGzLiIUcdTgTaXbNSRhwVXrTNH1qtHPMbe7Q6uU182IZIh59ObS8O5Mro8Yy5N20eQGwDFhB8tFb73DE8BQ
 #EXTINF:-1 tvg-id="kK2aX5UBrjBfS2_RBcKf" tvg-name="Zee Bangla" tvg-logo="https://assets-prod.services.toffeelive.com/kK2aX5UBrjBfS2_RBcKf/posters/ba5dd8dc-4f87-414a-b57f-c9ecdeda5253.png" group-title="Toffee",Zee Bangla
@@ -1801,7 +1805,7 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/znpxp4vh
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 01:20:29 AM 01-12-2026
+# last_update: 01:50:28 AM 01-12-2026
 #PLAYLIST:SonyLIV Sports Event Info
 #LAST_UPDATE:01:31 AM 01-12-2026
 #TELEGRAM:https://t.me/livesportsplay

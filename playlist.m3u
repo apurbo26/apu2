@@ -1,6 +1,6 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 11:45 PM 01-12-2026
+# Last Update: 12:00 AM 02-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
@@ -1781,7 +1781,7 @@ https://7d8dc76d676946ec8d372d4ed7b22333.mediatailor.us-west-2.amazonaws.com/v1/
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029396/1795086806204996_NZvsIND_1st_Test_Day4_landscape_thumb.jpg" group-title="Live Sports",1st Test - Day 4 - India Tour of New Zealand 2026
 https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1795360428~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=301b8def83b7d6b4123441be836add623e35070c6c13e2dd3a6699dbc68a7ddc
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:11:32 PM 01-12-2026
+#LAST_UPDATE:12:02 AM 02-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:4
@@ -1791,32 +1791,20 @@ https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9f58364bbb1f2c14db49f15e689f822e:f65989dac8cd65c4c125b777d7a46195
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gigppvigot/out/v1/bdc8d7ddc1c44a379fa51313f99af0c2/cenc.mpd
+https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/gigppvigot/out/v1/bdc8d7ddc1c44a379fa51313f99af0c2/cenc.mpd
 #EXTINF:-1 tvg-id="B0HSMV611F" tvg-name="South Africa vs. Bangladesh" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.91194db1-9035-4357-9182-c51cdf62e01e/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",South Africa vs. Bangladesh
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
 # last_update: 11:50:31 PM 01-12-2026
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:11:31 PM 01-12-2026
+#LAST_UPDATE:12:01 AM 02-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:2
+#LIVE_COUNT:0
 #UPCOMING_COUNT:18
-#EXTINF:-1 tvg-id="amzn1.dv.gti.40668054-e1ba-4baf-b599-c07b45259925" tvg-name="Kaun Banega Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.40668054-e1ba-4baf-b599-c07b45259925/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Kaun Banega Crorepati
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f580df8f67101aff542dcc97bfdf0d1d:c1caf589af4d9abc1ff3a201c8f9dd61
-https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/yvhdfwzzzw/out/v1/b3ab9255dea0432296b64cbe7338fda8/cenc.mpd
-#EXTINF:-1 tvg-id="amzn1.dv.gti.75967ef1-518d-4c13-b696-44e954f12050" tvg-name="Kon Honaar Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.75967ef1-518d-4c13-b696-44e954f12050/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Kon Honaar Crorepati
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d5eada648825e13c83fa8ac9c7e5f69e:cee672b38d6ba581f428cdf2b1cf9c40
-https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/5gdzbqqa80/out/v1/52d3988f6e76439982baeaf631fe2db4/cenc.mpd

@@ -1,6 +1,6 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 05:45 PM 03-12-2026
+# Last Update: 06:00 PM 03-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
@@ -13,6 +13,8 @@ https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154
 #EXTINF:-1 tvg-id="tapmad-20562" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960230171020x576.jpg" group-title="Football", Shanghai Shenhua FC (CHN) vs Preah Khan Reach Svay Rieng FC (CAM) - MATCHDAY 6 - AFC Champions League Two 2026/27
 https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20557" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960226621020x576.jpg" group-title="Football", FC Machida Zelvia (JPN) vs Tampines Rovers FC (SGP) - MATCHDAY 6 - AFC Champions League Two 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20577" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960252141020x576.jpg" group-title="Football", Kitchee SC (HKG) vs Kuching City FC (MAS) - MATCHDAY 6 - AFC Champions League Two 2026/27
 https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
 #EXTINF:-1 tvg-id="Xi_Ga5oBNnOkwJLWkhKP" tvg-name="Somoy TV" tvg-logo="https://assets-prod.services.toffeelive.com/Xi_Ga5oBNnOkwJLWkhKP/posters/ef2899d5-1ae0-4fee-aee5-45f9b0b3ba80.png" group-title="Toffee",Somoy TV
 https://prod-linear-media.toffeelive.com/cdn/live/somoy_tv/playlist.m3u8?edge-cache-token=Expires=1796301027~Starts=1796297427~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMWY1YzdmNDItZWJkMi00ZmUwLWJlYWItNWM5ZTIzMDc3ZmI1In0~Signature=q5b1x-1ixBGeDgXKQWvLZIhVlFACRtAPAuGZWMWo-jbA1sgXieCdAeYZj5vyIOdmtziNAb5FCw2gVLenqbdvBw
@@ -1791,7 +1793,7 @@ https://7d8dc76d676946ec8d372d4ed7b22333.mediatailor.us-west-2.amazonaws.com/v1/
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029396/1795086806204996_NZvsIND_1st_Test_Day4_landscape_thumb.jpg" group-title="Live Sports",1st Test - Day 4 - India Tour of New Zealand 2026
 https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1795360428~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=301b8def83b7d6b4123441be836add623e35070c6c13e2dd3a6699dbc68a7ddc
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:05:32 PM 03-12-2026
+#LAST_UPDATE:06:02 PM 03-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:3
@@ -1821,7 +1823,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/okogqfi87n/out/v1
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030354/1796029107096818_DP-World_27_Nedbank-Golf-Challenge_landscape_thumb.jpg" group-title="Live Sports",Nedbank Golf Challenge - Day 1 - DP World Tour
 https://sonydaimenew.akamaized.net/hls/live/2120301/Golf_Ned0312/ENG/master.m3u8?hdnea=exp=1796348630~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=c185b38df147f452966e52fc8c8e709e5d23fc0cea71eb7ac4ed0024e35b4c96
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:05:31 PM 03-12-2026
+#LAST_UPDATE:06:01 PM 03-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:1
@@ -1831,4 +1833,4 @@ https://sonydaimenew.akamaized.net/hls/live/2120301/Golf_Ned0312/ENG/master.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ec8fc0096b7c8c2cb3fc04dcfa50580d:14bc9d3104981aa6424397b5122c10f1
-https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/sbp9lyggll/out/v1/b935e5bf889346bbb3040b09138a57ad/cenc.mpd
+https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/sbp9lyggll/out/v1/b935e5bf889346bbb3040b09138a57ad/cenc.mpd

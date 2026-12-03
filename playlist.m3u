@@ -1,11 +1,19 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 03:15 PM 03-12-2026
+# Last Update: 03:45 PM 03-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
 #EXTINF:-1 tvg-id="tapmad-19219" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962018051020x576.jpg" group-title="Cricket", Perth Scorchers Women vs Brisbane Heat Women - Challenger - Women's Big Bash League 2026
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20572" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960247551020x576.jpg" group-title="Football", Adelaide United FC (AUS) vs BG Pathum United (THA) - MATCHDAY 6 - AFC Champions League Two 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20567" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960243071020x576.jpg" group-title="Football", Lion City Sailors FC (SGP) vs Tai Po FC (HKG) - MATCHDAY 6 - AFC Champions League Two 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20562" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960230171020x576.jpg" group-title="Football", Shanghai Shenhua FC (CHN) vs Preah Khan Reach Svay Rieng FC (CAM) - MATCHDAY 6 - AFC Champions League Two 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20557" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960226621020x576.jpg" group-title="Football", FC Machida Zelvia (JPN) vs Tampines Rovers FC (SGP) - MATCHDAY 6 - AFC Champions League Two 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
 #EXTINF:-1 tvg-id="Xi_Ga5oBNnOkwJLWkhKP" tvg-name="Somoy TV" tvg-logo="https://assets-prod.services.toffeelive.com/Xi_Ga5oBNnOkwJLWkhKP/posters/ef2899d5-1ae0-4fee-aee5-45f9b0b3ba80.png" group-title="Toffee",Somoy TV
 https://prod-linear-media.toffeelive.com/cdn/live/somoy_tv/playlist.m3u8?edge-cache-token=Expires=1796293829~Starts=1796290229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMWY1YzdmNDItZWJkMi00ZmUwLWJlYWItNWM5ZTIzMDc3ZmI1In0~Signature=EBo_LB4_h585KrV1hZZJJycAREizlG8DWlA3DR2grW_jmLr8u3mcCiYN3AXHeSEhRm-HSQJjJJOCsH6aF5toAA
 #EXTINF:-1 tvg-id="kK2aX5UBrjBfS2_RBcKf" tvg-name="Zee Bangla" tvg-logo="https://assets-prod.services.toffeelive.com/kK2aX5UBrjBfS2_RBcKf/posters/ba5dd8dc-4f87-414a-b57f-c9ecdeda5253.png" group-title="Toffee",Zee Bangla
@@ -1803,9 +1811,9 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/okogqfi87n/
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 03:20:30 PM 03-12-2026
+# last_update: 03:50:28 PM 03-12-2026
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030354/1796029107096818_DP-World_27_Nedbank-Golf-Challenge_landscape_thumb.jpg" group-title="Live Sports",Nedbank Golf Challenge - Day 1 - DP World Tour
-https://sonydaimenew.akamaized.net/hls/live/2120301/Golf_Ned0312/ENG/master.m3u8?hdnea=exp=1796339630~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5ac801082c551224dd68a50b1858172dc8d57053299400c7274c1a5677a50473
+https://sonydaimenew.akamaized.net/hls/live/2120301/Golf_Ned0312/ENG/master.m3u8?hdnea=exp=1796341312~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=66346184fa6b0b602fda475d6a21ea75d9b72548dceb01b265a04b334ff5b550
 #PLAYLIST:SonyLIV Sports Event Info
 #LAST_UPDATE:03:31 PM 03-12-2026
 #TELEGRAM:https://t.me/livesportsplay

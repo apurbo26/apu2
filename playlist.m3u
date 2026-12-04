@@ -1,6 +1,6 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 07:30 PM 04-12-2026
+# Last Update: 07:45 PM 04-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
@@ -8,6 +8,10 @@
 https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20671" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963653401020x576.jpg" group-title="Football", Al-Khaleej vs Al-Ittihad - MATCHDAY 14 - Saudi Pro League 2026/27 - Server 2
 https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20740" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962045091020x576.jpg" group-title="Mma", Hasanboy Dusmatov vs Roderick Bautista - Final - IBA Men's World Boxing Championships 2026 - Server 1
+https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20740" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962045091020x576.jpg" group-title="Mma", Hasanboy Dusmatov vs Roderick Bautista - Final - IBA Men's World Boxing Championships 2026 - Server 2
+https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8
 #EXTINF:-1 tvg-id="Xi_Ga5oBNnOkwJLWkhKP" tvg-name="Somoy TV" tvg-logo="https://assets-prod.services.toffeelive.com/Xi_Ga5oBNnOkwJLWkhKP/posters/ef2899d5-1ae0-4fee-aee5-45f9b0b3ba80.png" group-title="Toffee",Somoy TV
 https://prod-linear-media.toffeelive.com/cdn/live/somoy_tv/playlist.m3u8?edge-cache-token=Expires=1796394630~Starts=1796391030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMWY1YzdmNDItZWJkMi00ZmUwLWJlYWItNWM5ZTIzMDc3ZmI1In0~Signature=qfBXOuirEWY26CUjbPjnJCquihjW-TlHUciD7L0N0d3or2lFsQccgLOZjnWVY7VzYDONqoW5Q352MiyTnq8bDg
 #EXTINF:-1 tvg-id="kK2aX5UBrjBfS2_RBcKf" tvg-name="Zee Bangla" tvg-logo="https://assets-prod.services.toffeelive.com/kK2aX5UBrjBfS2_RBcKf/posters/ba5dd8dc-4f87-414a-b57f-c9ecdeda5253.png" group-title="Toffee",Zee Bangla
@@ -437,15 +441,13 @@ https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kyviiznwb
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 07:20:27 PM 04-12-2026
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611719504995_DP-World_27_Nedbank-Golf-Challenge_Day2_landscape_thumb.jpg" group-title="Live Sports",Nedbank Golf Challenge - Day 2 - DP World Tour
-https://sonydaimenew.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/master.m3u8?hdnea=exp=1796440381~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f2154f61f03787b42bec058b895f88fe30ef5445e7e1207c9379333dc9da0ee8
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795674509894934_ISL26_OdishaFC_vs_BengaluruFC_landscape_thumb.jpg" group-title="Live Sports",Odisha FC vs Bengaluru FC - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120307/footlive0412/ENG/master.m3u8?hdnea=exp=1796440381~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f2154f61f03787b42bec058b895f88fe30ef5445e7e1207c9379333dc9da0ee8
+# last_update: 07:50:27 PM 04-12-2026
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030529/1796281664543456_Zuffa-Boxing_Prelim-Main-Card_landscape_thumb.jpg" group-title="Live Sports",Prelims & Main Card - Zuffa Boxing
-https://sonydaimenew.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/master.m3u8?hdnea=exp=1796440381~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f2154f61f03787b42bec058b895f88fe30ef5445e7e1207c9379333dc9da0ee8
+https://sonydaimenew.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/master.m3u8?hdnea=exp=1796442216~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e46c9221b8cbdd00c52914e6d8bc270b38237341104af2f61bf107a6daa00aba
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611719504995_DP-World_27_Nedbank-Golf-Challenge_Day2_landscape_thumb.jpg" group-title="Live Sports",Nedbank Golf Challenge - Day 2 - DP World Tour
+https://sonydaimenew.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/master.m3u8?hdnea=exp=1796442216~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e46c9221b8cbdd00c52914e6d8bc270b38237341104af2f61bf107a6daa00aba
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703125362934_ISL26_EBFC_vs_PunjabFC_landscape_thumb.jpg" group-title="Live Sports",East Bengal FC vs Punjab FC - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120299/footlive0412/ENG/master.m3u8?hdnea=exp=1796440381~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f2154f61f03787b42bec058b895f88fe30ef5445e7e1207c9379333dc9da0ee8
+https://sonydaimenew.akamaized.net/hls/live/2120299/footlive0412/ENG/master.m3u8?hdnea=exp=1796442216~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e46c9221b8cbdd00c52914e6d8bc270b38237341104af2f61bf107a6daa00aba
 #PLAYLIST:SonyLIV Sports Event Info
 #LAST_UPDATE:07:31 PM 04-12-2026
 #TELEGRAM:https://t.me/livesportsplay

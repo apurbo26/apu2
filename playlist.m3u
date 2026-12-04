@@ -1,6 +1,6 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 04:45 PM 04-12-2026
+# Last Update: 05:00 PM 04-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
@@ -391,10 +391,10 @@ https://m3uworld4k.s.gy/awarapan2-hd.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/original//lD3J6zTbWkVtPYuSUuuBwpuKMCO.jpg" group-title="Movies",Jana Nayagan (2026)
 https://m3uworld4k.s.gy/jana-nayagan-2026.mkv
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:04:32 PM 04-12-2026
+#LAST_UPDATE:05:02 PM 04-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:4
+#LIVE_COUNT:3
 #UPCOMING_COUNT:0
 #EXTINF:-1 tvg-id="B0HSFH21KZ" tvg-name="Day 2" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.26ee822d-30b6-42c8-8a94-735e75cee2c0/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",Day 2
 #KODIPROP:inputstream=inputstream.adaptive
@@ -407,7 +407,13 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/3e2jwzlivy/out/v1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9590ea43d0f770c24205e23440d8af8c:b127454380d8fffc3acd12575b2b4adb
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mnxueephr4/out/v1/b0eeb77d4e1f4b02b4e3325fd712267e/cenc.mpd
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mnxueephr4/out/v1/b0eeb77d4e1f4b02b4e3325fd712267e/cenc.mpd
+#EXTINF:-1 tvg-id="B0HR9Z19YK" tvg-name="South Africa vs. Bangladesh" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.373c15a7-8824-4a64-a4bc-c84c6a09a2a3/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",South Africa vs. Bangladesh
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=18923ed9e05486fd7eb501f0e549031f:0f6df1d7484875048f2b1f94cb42d15a
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kyviiznwbf/out/v1/a91cb57f7de9467d8e91aecaa3140f8a/cenc.mpd
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
@@ -417,17 +423,23 @@ https://sonydaimenew.akamaized.net/hls/live/2120307/footlive0412/ENG/master.m3u8
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611719504995_DP-World_27_Nedbank-Golf-Challenge_Day2_landscape_thumb.jpg" group-title="Live Sports",Nedbank Golf Challenge - Day 2 - DP World Tour
 https://sonydaimenew.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/master.m3u8?hdnea=exp=1796431312~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=69c3e2f798db556cd2a3a67a67e2b2df4cb43a82e2583c2e20b1b238b5c5d5f8
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:04:41 PM 04-12-2026
+#LAST_UPDATE:05:01 PM 04-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:1
-#UPCOMING_COUNT:19
+#LIVE_COUNT:2
+#UPCOMING_COUNT:18
 #EXTINF:-1 tvg-id="amzn1.dv.gti.dd61c24b-a091-4f34-b81c-7173b55c04db" tvg-name="Nedbank Golf Challenge - Day 2 - 4 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.dd61c24b-a091-4f34-b81c-7173b55c04db/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Nedbank Golf Challenge - Day 2 - 4 Dec 2026
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ef5e0f308fecd37bc6a0695a1e77c7b7:26855bf8fc3c008b675a30b7d42cebdc
-https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/uiodbuw3wx/out/v1/6647ae913942469fb2ec48086ef2de63/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/uiodbuw3wx/out/v1/6647ae913942469fb2ec48086ef2de63/cenc.mpd
+#EXTINF:-1 tvg-id="amzn1.dv.gti.a1e6d88a-3339-4bc8-a282-5d8ae5894389" tvg-name="Odisha FC vs Bengaluru FC - 4 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a1e6d88a-3339-4bc8-a282-5d8ae5894389/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Odisha FC vs Bengaluru FC - 4 Dec 2026
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4db609bd3dfc8a248b89025e67593861:a337dd413d59c4e7e85f1ce944609708
+https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/vpomj28ors/out/v1/e14583fcca034a7aa4049c024cbeb00b/cenc.mpd
 #EXTINF:-1 group-title="𝐈𝐧𝐝𝐢𝐚𝐧 𝐁𝐚𝐧𝐠𝐥𝐚"  tvg-logo="https://tinyurl.com/mr2dec8v",Zee Bangla
 https://tvsen6.aynaott.com/ZeeBangla/index.m3u8
 #EXTINF:-1 group-title="Indian"  tvg-logo="https://tinyurl.com/mr2dec8v",Star Jalsha

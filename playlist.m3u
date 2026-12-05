@@ -1,6 +1,6 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 09:00 PM 05-12-2026
+# Last Update: 09:15 PM 05-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
@@ -8,6 +8,10 @@
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20746" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963670601020x576.jpg" group-title="Football", Racing Santander vs Deportivo - MATCHDAY 15 - LaLiga 2026/27 - Server 2
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20743" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963671281020x576.jpg" group-title="Football", Rayo Vallecano vs Levante - MATCHDAY 15 - LaLiga 2026/27 - Server 1
+https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20743" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963671281020x576.jpg" group-title="Football", Rayo Vallecano vs Levante - MATCHDAY 15 - LaLiga 2026/27 - Server 2
+https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
 #EXTINF:-1 tvg-id="Xi_Ga5oBNnOkwJLWkhKP" tvg-name="Somoy TV" tvg-logo="https://assets-prod.services.toffeelive.com/Xi_Ga5oBNnOkwJLWkhKP/posters/ef2899d5-1ae0-4fee-aee5-45f9b0b3ba80.png" group-title="Toffee",Somoy TV
 https://prod-linear-media.toffeelive.com/cdn/live/somoy_tv/playlist.m3u8?edge-cache-token=Expires=1796486430~Starts=1796482830~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMWY1YzdmNDItZWJkMi00ZmUwLWJlYWItNWM5ZTIzMDc3ZmI1In0~Signature=mpyd0XPZOnW9FDraZBjTQeseVodyFyvk6VPzxQ_DI5abOFeK_iRjAlx6FH8YSEYtRUTYv1fqIfliu1U4HSFBBQ
 #EXTINF:-1 tvg-id="kK2aX5UBrjBfS2_RBcKf" tvg-name="Zee Bangla" tvg-logo="https://assets-prod.services.toffeelive.com/kK2aX5UBrjBfS2_RBcKf/posters/ba5dd8dc-4f87-414a-b57f-c9ecdeda5253.png" group-title="Toffee",Zee Bangla
@@ -437,9 +441,9 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapix
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 08:50:27 PM 05-12-2026
+# last_update: 09:20:27 PM 05-12-2026
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030262/1795891811503950_ISL_Inter_Kashi_vs_Mohun_Bagan_SG_live_landscape_thumb.jpg" group-title="Live Sports",Inter Kashi vs Mohun Bagan Super Giant - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120304/Footlive0512/ENG/master.m3u8?hdnea=exp=1796532217~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=222353c1d500235a9f957e5f78e9f63e11ea86591c52a85748c5c02e736d701d
+https://sonydaimenew.akamaized.net/hls/live/2120304/Footlive0512/ENG/master.m3u8?hdnea=exp=1796533937~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f315b46f24a8a19ee22005c3887188955f30391ceeee6f9c88048fe35e307533
 #PLAYLIST:SonyLIV Sports Event Info
 #LAST_UPDATE:09:01 PM 05-12-2026
 #TELEGRAM:https://t.me/livesportsplay

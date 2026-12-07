@@ -1,6 +1,6 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 10:15 PM 07-12-2026
+# Last Update: 10:30 PM 07-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
@@ -395,23 +395,23 @@ https://m3uworld4k.s.gy/awarapan2-hd.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/original//lD3J6zTbWkVtPYuSUuuBwpuKMCO.jpg" group-title="Movies",Jana Nayagan (2026)
 https://m3uworld4k.s.gy/jana-nayagan-2026.mkv
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:10:02 PM 07-12-2026
+#LAST_UPDATE:10:32 PM 07-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:3
 #UPCOMING_COUNT:0
-#EXTINF:-1 tvg-id="B0HS8SNHLC" tvg-name="International League T20 2026 - 22nd Match - Mi Emirates vs Gulf Giants" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.2f1a0974-add0-4295-92d4-2c8a30edea9c/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",International League T20 2026 - 22nd Match - Mi Emirates vs Gulf Giants
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=be336cb1442e5dcc8a411ca21517d5e6:924bccf02b8f7d8c11bafe6ecbaec34a
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ll4uplons8/out/v1/d2c050c73a284d77afc5563f6d302488/cenc.mpd
 #EXTINF:-1 tvg-id="B0HR8X6M6Q" tvg-name="South Africa vs. Bangladesh" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.72706e13-cdb2-46e4-b825-1c436c7469f3/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",South Africa vs. Bangladesh
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=24ca0b18d354cd881fe9fd389cfb9c6d:efc83a48e4a765d581f8be3d5366e71d
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w4qodukrxb/out/v1/80dd2534126b4cbe9171cf9317ac3181/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w4qodukrxb/out/v1/80dd2534126b4cbe9171cf9317ac3181/cenc.mpd
+#EXTINF:-1 tvg-id="B0HS8SNHLC" tvg-name="International League T20 2026 - 22nd Match - Mi Emirates vs Gulf Giants" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.2f1a0974-add0-4295-92d4-2c8a30edea9c/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",International League T20 2026 - 22nd Match - Mi Emirates vs Gulf Giants
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be336cb1442e5dcc8a411ca21517d5e6:924bccf02b8f7d8c11bafe6ecbaec34a
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ll4uplons8/out/v1/d2c050c73a284d77afc5563f6d302488/cenc.mpd
 #EXTINF:-1 tvg-id="B0HSS2V22X" tvg-name="Polish Billiards Championships" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.89dca9f4-814d-4457-ad78-7e71450bea5a/6/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",Polish Billiards Championships
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -423,7 +423,7 @@ https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9
 # owner: Md Sohanur Rahman Hady
 # last_update: 10:20:30 PM 07-12-2026
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:10:01 PM 07-12-2026
+#LAST_UPDATE:10:31 PM 07-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:4
@@ -433,25 +433,25 @@ https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fd9c8ad5096afe6a6aa59fc42a29afdd:e72fb58bc4fa1586656ee7f26d813a5f
-https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc.mpd
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc.mpd
 #EXTINF:-1 tvg-id="amzn1.dv.gti.be5ca5ef-117c-4503-a5e3-4cd51c720c17" tvg-name="APV Soak Test Asset 1 - 7 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.be5ca5ef-117c-4503-a5e3-4cd51c720c17/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",APV Soak Test Asset 1 - 7 Dec 2026
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1b43e9c319cc1074eaf5b50ded702415:eb38d47743cdc921253bdc80ba65c4a9
-https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/wvziwy47fn/out/v1/249b120b597f4e61ae1c136c8b250ee3/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/wvziwy47fn/out/v1/249b120b597f4e61ae1c136c8b250ee3/cenc.mpd
 #EXTINF:-1 tvg-id="amzn1.dv.gti.2e62aa2c-f4f5-495b-a103-b6063d279434" tvg-name="Kaun Banega Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2e62aa2c-f4f5-495b-a103-b6063d279434/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Kaun Banega Crorepati
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6b38e4115a77e03fad22a20772e067a2:b2c278b9a326527eb8ea4fc8b31fa166
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/itsd6fj2dx/out/v1/6fdee11a4dad4fb59ed11b7dcadbb016/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/itsd6fj2dx/out/v1/6fdee11a4dad4fb59ed11b7dcadbb016/cenc.mpd
 #EXTINF:-1 tvg-id="amzn1.dv.gti.84a7a408-2049-4877-bfb3-8dda102fd0ec" tvg-name="Kon Honaar Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.84a7a408-2049-4877-bfb3-8dda102fd0ec/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Kon Honaar Crorepati
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=dc0c106af30fc5e95fe39753372b8ca7:bf114906beb288217479ddff999d36b4
-https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/xocz3eb4i7/out/v1/9ca2744b20b04932bacebbbdaa4b7577/cenc.mpd
+https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/xocz3eb4i7/out/v1/9ca2744b20b04932bacebbbdaa4b7577/cenc.mpd
 #EXTINF:-1 group-title="𝐈𝐧𝐝𝐢𝐚𝐧 𝐁𝐚𝐧𝐠𝐥𝐚"  tvg-logo="https://tinyurl.com/mr2dec8v",Zee Bangla
 https://tvsen6.aynaott.com/ZeeBangla/index.m3u8
 #EXTINF:-1 group-title="Indian"  tvg-logo="https://tinyurl.com/mr2dec8v",Star Jalsha

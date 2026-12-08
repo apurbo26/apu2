@@ -1,9 +1,15 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 09:45 PM 08-12-2026
+# Last Update: 10:00 PM 08-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
+#EXTINF:-1 tvg-id="tapmad-20592" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962830121020x576.jpg" group-title="Football", Al Shorta (IRQ) vs East Bengal FC (IND) - MATCHDAY 6 - AFC Champions League Two 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20587" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962827171020x576.jpg" group-title="Football", Al Hussein (JOR) vs Al Seeb Club (OMA) - MATCHDAY 6 - AFC Champions League Two 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20504" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962837451020x576.jpg" group-title="Football", Al Gharafa SC (QAT) vs Al Nassr Club (KSA) - MATCHDAY 6 - AFC Champions League Elite 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
 #EXTINF:-1 tvg-id="Xi_Ga5oBNnOkwJLWkhKP" tvg-name="Somoy TV" tvg-logo="https://assets-prod.services.toffeelive.com/Xi_Ga5oBNnOkwJLWkhKP/posters/ef2899d5-1ae0-4fee-aee5-45f9b0b3ba80.png" group-title="Toffee",Somoy TV
 https://prod-linear-media.toffeelive.com/cdn/live/somoy_tv/playlist.m3u8?edge-cache-token=Expires=1796747429~Starts=1796743829~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMWY1YzdmNDItZWJkMi00ZmUwLWJlYWItNWM5ZTIzMDc3ZmI1In0~Signature=MmhmOs1IEsyff8fV81dhcMyufJXh6K5X10E1q-v7N43TLB1uZkrIAurgUkkqAdi-VovctJDlLbWw_dqdAkpXBQ
 #EXTINF:-1 tvg-id="kK2aX5UBrjBfS2_RBcKf" tvg-name="Zee Bangla" tvg-logo="https://assets-prod.services.toffeelive.com/kK2aX5UBrjBfS2_RBcKf/posters/ba5dd8dc-4f87-414a-b57f-c9ecdeda5253.png" group-title="Toffee",Zee Bangla
@@ -389,7 +395,7 @@ https://m3uworld4k.s.gy/awarapan2-hd.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/original//lD3J6zTbWkVtPYuSUuuBwpuKMCO.jpg" group-title="Movies",Jana Nayagan (2026)
 https://m3uworld4k.s.gy/jana-nayagan-2026.mkv
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:09:32 PM 08-12-2026
+#LAST_UPDATE:10:02 PM 08-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:3
@@ -399,7 +405,7 @@ https://m3uworld4k.s.gy/jana-nayagan-2026.mkv
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=62cb6a1bc971fe6c6e43131b02419d74:af197f9c7615276d0f69e3feda103657
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/wxvwm40cus/out/v1/bf7c657addef43d0886e03363b4d6db7/cenc.mpd
+https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/wxvwm40cus/out/v1/bf7c657addef43d0886e03363b4d6db7/cenc.mpd
 #EXTINF:-1 tvg-id="B0HSS2V22X" tvg-name="Polish Billiards Championships" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.89dca9f4-814d-4457-ad78-7e71450bea5a/8/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",Polish Billiards Championships
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -413,7 +419,7 @@ https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796012722659384_UYL26_MD6_Bayern_vs_SK_Slavia_Praha_landscape_thumb.jpg" group-title="Live Sports",Bayern Munich vs SK Slavia Praha - UEFA Youth League 2026-27
 https://sonydaimenew.akamaized.net/hls/live/2120300/Footlive0812/ENG/master.m3u8?hdnea=exp=1796794934~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=579fb13e1bf8223c3067e4ba05e79410e797a903f89b762c9450fec9a486711c
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:09:31 PM 08-12-2026
+#LAST_UPDATE:10:01 PM 08-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:3
@@ -423,7 +429,7 @@ https://sonydaimenew.akamaized.net/hls/live/2120300/Footlive0812/ENG/master.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f6de44d75c0aa27639dbd0ed312c1b87:c549d60751dbc9e70811c983ec526782
-https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/baiaxcjpbi/out/v1/9b1ae077eba1455280c6bc045adb4508/cenc.mpd
+https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/baiaxcjpbi/out/v1/9b1ae077eba1455280c6bc045adb4508/cenc.mpd
 #EXTINF:-1 tvg-id="amzn1.dv.gti.a1160da8-5aca-4b75-a894-c95f17b0b94e" tvg-name="Kaun Banega Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a1160da8-5aca-4b75-a894-c95f17b0b94e/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Kaun Banega Crorepati
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -435,7 +441,7 @@ https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/720gutu3gg/out/v1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7171825e66062fa94fa887c2edb38fa6:b34b6e748b0a4a6c01a1051499b22f41
-https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/rfzsdyhk4t/out/v1/16b072c6f7144cc5b727edb298cd0c7b/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/rfzsdyhk4t/out/v1/16b072c6f7144cc5b727edb298cd0c7b/cenc.mpd
 #EXTINF:-1 group-title="𝐈𝐧𝐝𝐢𝐚𝐧 𝐁𝐚𝐧𝐠𝐥𝐚"  tvg-logo="https://tinyurl.com/mr2dec8v",Zee Bangla
 https://tvsen6.aynaott.com/ZeeBangla/index.m3u8
 #EXTINF:-1 group-title="Indian"  tvg-logo="https://tinyurl.com/mr2dec8v",Star Jalsha

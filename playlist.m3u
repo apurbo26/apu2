@@ -1,6 +1,6 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 11:45 PM 09-12-2026
+# Last Update: 12:00 AM 10-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
@@ -401,23 +401,29 @@ https://m3uworld4k.s.gy/awarapan2-hd.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/original//lD3J6zTbWkVtPYuSUuuBwpuKMCO.jpg" group-title="Movies",Jana Nayagan (2026)
 https://m3uworld4k.s.gy/jana-nayagan-2026.mkv
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:11:32 PM 09-12-2026
+#LAST_UPDATE:12:02 AM 10-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:4
 #UPCOMING_COUNT:0
+#EXTINF:-1 tvg-id="B0HT5RBVP6" tvg-name="Unknown Match" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.fcc2bf3a-7e03-43b8-8cf4-54e44e5b245f/6/CAROUSEL-BACKGROUND-8X3/en-US/3840x1440._UR3840,1440_SX2160_FMpng_.png" group-title="Prime Video Sports",Unknown Match
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
 #EXTINF:-1 tvg-id="B0HRS7BRWY" tvg-name="International League T20 2026 - 24th Match - Sharjah Warriorz vs Abu Dhabi Knight Riders" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.5e12835a-b193-4fd7-9e14-4e32512cc14b/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",International League T20 2026 - 24th Match - Sharjah Warriorz vs Abu Dhabi Knight Riders
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6021da0b9971189f34482f841e4043df:fb326e37e54a922b6a7515f1b25fb639
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bcjcrftwjt/out/v1/43529684cb174fabba4830edfe7d279e/cenc.mpd
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bcjcrftwjt/out/v1/43529684cb174fabba4830edfe7d279e/cenc.mpd
 #EXTINF:-1 tvg-id="B0HT5MRZGF" tvg-name="Polish Billiards Championships" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8ec39441-fa13-4791-aeb1-8b48fa4e0382/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="Prime Video Sports",Polish Billiards Championships
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=18ebe4e0e59f5ff07ed9879c4c0e0008:e172cb6887761bf883aa925e173e7b67
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc.mpd
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
@@ -427,29 +433,17 @@ https://sonydaimenew.akamaized.net/hls/live/2037141/Footlive0912/ENG/master.m3u8
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795675408249264_UCL26_Real-Betis-vs-Como_live_landscape_thumb.jpg" group-title="Live Sports",Real Betis vs Como - UEFA Champions League 2026-27
 https://sonydaimenew.akamaized.net/hls/live/2043696/Footlive0912/ENG/master.m3u8?hdnea=exp=1796888630~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6d0e4819ae17073cedaeecb698bf4b6b0ae4f719ab8cde91c87156071d2f9731
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:11:31 PM 09-12-2026
+#LAST_UPDATE:12:01 AM 10-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:4
+#LIVE_COUNT:2
 #UPCOMING_COUNT:16
-#EXTINF:-1 tvg-id="amzn1.dv.gti.25cbc5d2-108f-46c3-a6d8-b4e3dc519e09" tvg-name="Kaun Banega Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.25cbc5d2-108f-46c3-a6d8-b4e3dc519e09/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Kaun Banega Crorepati
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1790768fcc6b5f52bed2bd21add6d7a2:50bd138a52a33c8fdcaec43beec11315
-https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/mnsiia1prx/out/v1/7391675404554289b80820f7166a225a/cenc.mpd
-#EXTINF:-1 tvg-id="amzn1.dv.gti.2e83cf7d-bed0-453c-8232-81355176d052" tvg-name="Kon Honaar Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2e83cf7d-bed0-453c-8232-81355176d052/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Kon Honaar Crorepati
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=05e89814d8e9290fa8d7fef9dff8fc0a:b9a7294a03647b6e752b83b1a059e049
-https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/ml62mc1vxt/out/v1/50bac0121639415697eefb70cdaaa078/cenc.mpd
 #EXTINF:-1 tvg-id="amzn1.dv.gti.6e286ae3-043f-4b2e-a274-c18eefdcddcf" tvg-name="Slovan Bratislava vs. Shakhtar" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6e286ae3-043f-4b2e-a274-c18eefdcddcf/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="SonyLIV",Slovan Bratislava vs. Shakhtar
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c45a757a21c86c608bcc01d40e1cfd07:8a1d22be171c5f839474887b17efdc3c
-https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8nbl6o5nji/out/v1/95a5d5e8af4040d78bab2b54fac02c8d/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/8nbl6o5nji/out/v1/95a5d5e8af4040d78bab2b54fac02c8d/cenc.mpd
 #EXTINF:-1 tvg-id="amzn1.dv.gti.b87ad162-658c-4234-8c2f-7d9af09e37e1" tvg-name="Betis vs. Calcio Como 1907" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b87ad162-658c-4234-8c2f-7d9af09e37e1/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="SonyLIV",Betis vs. Calcio Como 1907
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

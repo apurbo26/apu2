@@ -1,9 +1,11 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 08:00 AM 12-12-2026
+# Last Update: 08:15 AM 12-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
+#EXTINF:-1 tvg-id="tapmad-20711" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960286451020x576.jpg" group-title="Cricket", Australia vs New Zealand - 1st Test - New Zealand Tour of Australia 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 #EXTINF:-1 tvg-id="Xi_Ga5oBNnOkwJLWkhKP" tvg-name="Somoy TV" tvg-logo="https://assets-prod.services.toffeelive.com/Xi_Ga5oBNnOkwJLWkhKP/posters/ef2899d5-1ae0-4fee-aee5-45f9b0b3ba80.png" group-title="Toffee",Somoy TV
 https://prod-linear-media.toffeelive.com/cdn/live/somoy_tv/playlist.m3u8?edge-cache-token=Expires=1797044430~Starts=1797040830~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMWY1YzdmNDItZWJkMi00ZmUwLWJlYWItNWM5ZTIzMDc3ZmI1In0~Signature=lgRZUjEgINA-w_xqXYb84_57AGT6nXRP_qYjXZn7zFbfXAcH_dg1T7rhFbYqDzj9SdhGgGCFtM3WgjAUi_t4CA
 #EXTINF:-1 tvg-id="kK2aX5UBrjBfS2_RBcKf" tvg-name="Zee Bangla" tvg-logo="https://assets-prod.services.toffeelive.com/kK2aX5UBrjBfS2_RBcKf/posters/ba5dd8dc-4f87-414a-b57f-c9ecdeda5253.png" group-title="Toffee",Zee Bangla
@@ -427,9 +429,9 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8ror
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 07:50:29 AM 12-12-2026
+# last_update: 08:20:30 AM 12-12-2026
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030824/1796797074812479_NZ-W_vs_BAN-W_2nd-T20I_live_landscape_thumb.jpg" group-title="Live Sports",2nd T20I - Bangladesh Women's Tour of New Zealand 2026
-https://sonydaimenew.akamaized.net/hls/live/2120301/criclive1112/ENG/master.m3u8?hdnea=exp=1797090229~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6bdbf225eb8fd0c81dab10dc85f1b25e406d15b656a5e978e1d1cacf81635add
+https://sonydaimenew.akamaized.net/hls/live/2120301/criclive1112/ENG/master.m3u8?hdnea=exp=1797092030~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4653ef20460ba93556694109eb99d1750d65e3e8cf3320cb5a87b498c2408b21
 #PLAYLIST:SonyLIV Sports Event Info
 #LAST_UPDATE:11:01 AM 11-12-2026
 #TELEGRAM:https://t.me/livesportsplay

@@ -1,11 +1,9 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 12:30 PM 15-12-2026
+# Last Update: 12:45 PM 15-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
-#EXTINF:-1 tvg-id="tapmad-20878" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968071931020x576.jpg" group-title="Cricket", Westside Falcons vs Melbourne Wolves - Group Stage - Melbourne Super League Premiers 2026
-https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
 #EXTINF:-1 tvg-id="Xi_Ga5oBNnOkwJLWkhKP" tvg-name="Somoy TV" tvg-logo="https://assets-prod.services.toffeelive.com/Xi_Ga5oBNnOkwJLWkhKP/posters/ef2899d5-1ae0-4fee-aee5-45f9b0b3ba80.png" group-title="Toffee",Somoy TV
 https://prod-linear-media.toffeelive.com/cdn/live/somoy_tv/playlist.m3u8?edge-cache-token=Expires=1797319829~Starts=1797316229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=bagwelU96O8Y4WgoKYt8MVNatz3RsC1gL3hxawivrel-nT7XbE65xgpMzVu3UBJpts3jgYwIuH3fLtHYPARRCw
 #EXTINF:-1 tvg-id="kK2aX5UBrjBfS2_RBcKf" tvg-name="Zee Bangla" tvg-logo="https://assets-prod.services.toffeelive.com/kK2aX5UBrjBfS2_RBcKf/posters/ba5dd8dc-4f87-414a-b57f-c9ecdeda5253.png" group-title="Toffee",Zee Bangla
@@ -411,11 +409,11 @@ https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixo
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 12:20:26 PM 15-12-2026
+# last_update: 12:50:28 PM 15-12-2026
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030824/1796797257141479_NZ-W_vs_BAN-W_3rd-T20I_live_landscape_thumb.jpg" group-title="Live Sports",3rd T20I - Bangladesh Women's Tour of New Zealand 2026
-https://sonydaimenew.akamaized.net/hls/live/2120301/criclive1512/ENG/master.m3u8?hdnea=exp=1797365608~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=d9d5570da04da7b07d3385905e31d327ad50b97a295d4062a31911e79cf31254
+https://sonydaimenew.akamaized.net/hls/live/2120301/criclive1512/ENG/master.m3u8?hdnea=exp=1797367319~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=52a75561a68c68a5f6d822c73648d108ab62bbc611b5125065a925ef7e401c9f
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030995/1796994575913298_AWCU19_15Dec_India_vs_Thailand_live_landscape_thumb.jpg" group-title="Live Sports",India vs Thailand - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797365608~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=d9d5570da04da7b07d3385905e31d327ad50b97a295d4062a31911e79cf31254
+https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797367319~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=52a75561a68c68a5f6d822c73648d108ab62bbc611b5125065a925ef7e401c9f
 #PLAYLIST:SonyLIV Sports Event Info
 #LAST_UPDATE:11:01 AM 11-12-2026
 #TELEGRAM:https://t.me/livesportsplay

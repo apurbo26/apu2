@@ -1,10 +1,12 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 08:00 AM 15-12-2026
+# Last Update: 08:15 AM 15-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
 #EXTINF:-1 tvg-id="tapmad-20874" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968009621020x576.jpg" group-title="Cricket", Victorian Royals vs Melbourne Pirates - Group Stage - Melbourne Super League Premiers 2026
+https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20878" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968071931020x576.jpg" group-title="Cricket", Westside Falcons vs Melbourne Wolves - Group Stage - Melbourne Super League Premiers 2026
 https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
 #EXTINF:-1 tvg-id="Xi_Ga5oBNnOkwJLWkhKP" tvg-name="Somoy TV" tvg-logo="https://assets-prod.services.toffeelive.com/Xi_Ga5oBNnOkwJLWkhKP/posters/ef2899d5-1ae0-4fee-aee5-45f9b0b3ba80.png" group-title="Toffee",Somoy TV
 https://prod-linear-media.toffeelive.com/cdn/live/somoy_tv/playlist.m3u8?edge-cache-token=Expires=1797303628~Starts=1797300028~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=oETKgM6SEQTVM9bGnWL1kI8Rlp-cjarI8rK2uQnAiwL66uKTD19yXJlbrwnbhXCe4oqLY21kwcB941U21SnHCQ
@@ -411,7 +413,7 @@ https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvye
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 07:50:28 AM 15-12-2026
+# last_update: 08:20:29 AM 15-12-2026
 #PLAYLIST:SonyLIV Sports Event Info
 #LAST_UPDATE:11:01 AM 11-12-2026
 #TELEGRAM:https://t.me/livesportsplay

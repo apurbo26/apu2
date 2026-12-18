@@ -1,11 +1,15 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 01:30 PM 18-12-2026
+# Last Update: 01:45 PM 18-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
 #EXTINF:-1 tvg-id="tapmad-20712" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960288141020x576.jpg" group-title="Cricket", Australia vs New Zealand - 2nd Test - New Zealand Tour of Australia 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20705" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960349431020x576.jpg" group-title="Cricket", South Africa vs England - 1st Test - England Tour of South Africa 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20819" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962871461020x576.jpg" group-title="Cricket", Melbourne Stars vs Adelaide Strikers - Group Stage - Big Bash League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20902" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974099861020x576.jpg" group-title="Cricket", MSL - Match Day 6 - Group Stage - Melbourne Super League Premiers 2026
 https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
 #EXTINF:-1 tvg-id="Xi_Ga5oBNnOkwJLWkhKP" tvg-name="Somoy TV" tvg-logo="https://assets-prod.services.toffeelive.com/Xi_Ga5oBNnOkwJLWkhKP/posters/ef2899d5-1ae0-4fee-aee5-45f9b0b3ba80.png" group-title="Toffee",Somoy TV
@@ -425,9 +429,9 @@ https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/f5nxg7lie
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 01:20:33 PM 18-12-2026
+# last_update: 01:50:35 PM 18-12-2026
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031216/1797492194396749_AWCU19_18Dec_SF_SL_vs_PAK_live_landscape_thumb.jpg" group-title="Live Sports",Sri Lanka vs Pakistan - Semi-Final - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797628433~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3ac4bd2a65017f99124c0a5d4e5af48c5dc9e606e9daab4406124de69ccc4fab
+https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797630235~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5e6d802af63a22fd74911e0e322441d6436c5c7600b5dbe2459a1b298e522b24
 #PLAYLIST:SonyLIV Sports Event Info
 #LAST_UPDATE:11:01 AM 11-12-2026
 #TELEGRAM:https://t.me/livesportsplay

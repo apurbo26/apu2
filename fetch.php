@@ -7,7 +7,7 @@ $m3u_urls = [
     'https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.m3u',
     'https://raw.githubusercontent.com/srhady/SonyLiv/refs/heads/main/sonyliv_playlist.m3u',
     'https://raw.githubusercontent.com/srhady/sonyliv_X_prime/refs/heads/main/live.m3u',
-    'https://raw.githubusercontent.com/apurbo26/aputv/refs/heads/main/playlist.m3u'
+    'https://liljnnprtqwoimmsjuhy.supabase.co/storage/v1/object/public/IPTV-Network/Auto%20Update/playlist_one.m3u'
 ];
 
 $output_file = 'playlist.m3u';

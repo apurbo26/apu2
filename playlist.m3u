@@ -1,6 +1,6 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 04:30 PM 18-12-2026
+# Last Update: 04:45 PM 18-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
@@ -8,8 +8,6 @@
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20819" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962871461020x576.jpg" group-title="Cricket", Melbourne Stars vs Adelaide Strikers - Group Stage - Big Bash League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-20398" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17975412171020x576.jpg" group-title="Football", Arambagh Krira Shangha vs Fakirerpool Young Mens Club - Round 9 - Bangladesh Football League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20396" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17972336931020x576.jpg" group-title="Football", Chattogram City FC vs Rahamatgonj MFS - Round 9 - Bangladesh Football League 2026/27
 https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20395" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17972336141020x576.jpg" group-title="Football", Brothers Union Ltd vs Bashundhara Kings - Round 9 - Bangladesh Football League 2026/27
@@ -284,9 +282,9 @@ https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1se7tjrcb
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 04:20:34 PM 18-12-2026
+# last_update: 04:50:33 PM 18-12-2026
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031210/1797487576683200_AWCU19_18Dec_SF_India_vs_Bangladesh_live_landscape_thumb.jpg" group-title="Live Sports",India vs Bangladesh - Semi-Final - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797639233~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=538660c21acfc9fe82cf4ea3859f5ce72c754a01dd59243ba626baa3f46357eb
+https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797641033~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=98c6b7478a9841b0d87c5eac0c7a1f66552f8967ebc07b476c80349fc0cd4aed
 #PLAYLIST:SonyLIV Sports Event Info
 #LAST_UPDATE:11:01 AM 11-12-2026
 #TELEGRAM:https://t.me/livesportsplay

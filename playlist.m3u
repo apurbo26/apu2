@@ -1,6 +1,6 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 05:00 PM 20-12-2026
+# Last Update: 05:15 PM 20-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
@@ -8,6 +8,8 @@
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20821" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968920561020x576.jpg" group-title="Cricket", Perth Scorchers vs Hobart Hurricanes - Group Stage - Big Bash League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-21192" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17973760031020x576.jpg" group-title="Racing", Race - Grand Prix of Sharjah - Main Race - UIM F1H2O World Championship 2026
+https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
 error code: 1027
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTixEQL7_mQWeOaq__wvzKV-SU9uUbVA1_F3XlwMIP2ew&s=10" group-title="🚬📺📀INDIAN MOVIES CH☁️ 🌙 🦋 ❤️",Colours Cineplex superhit
 http://live.balajibroadband.com:3500/live/1450.m3u8
@@ -276,11 +278,11 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/51fa04gm
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 04:50:43 PM 20-12-2026
+# last_update: 05:20:32 PM 20-12-2026
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031292/1797664549938972_AC26_womens_U19_final_SL_vs_INDIA_live_landscape_thumb.jpg" group-title="Live Sports",Sri Lanka vs India - Final - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797813797~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=64a89d4e883b8e2c9e4ebe1fd6ca5cad6eedaadb0c27b5ceb1db81eede12016f
+https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797815592~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ad74f42eaaed978d597d1e93dfd3f8b3f2cc5a610d2e29063c8bebbb1a5e29de
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310189683168_ISL26_SportingClubDelhi_vs_ChurchillBrothersFC_landscape_thumb.jpg" group-title="Live Sports",Sporting Club Delhi vs Churchill Brothers FC - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120303/Footlive2012/ENG/master.m3u8?hdnea=exp=1797813797~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=64a89d4e883b8e2c9e4ebe1fd6ca5cad6eedaadb0c27b5ceb1db81eede12016f
+https://sonydaimenew.akamaized.net/hls/live/2120303/Footlive2012/ENG/master.m3u8?hdnea=exp=1797815592~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ad74f42eaaed978d597d1e93dfd3f8b3f2cc5a610d2e29063c8bebbb1a5e29de
 #PLAYLIST:SonyLIV Sports Event Info
 #LAST_UPDATE:11:01 AM 11-12-2026
 #TELEGRAM:https://t.me/livesportsplay

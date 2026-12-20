@@ -1,13 +1,13 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 07:00 PM 20-12-2026
+# Last Update: 07:15 PM 20-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
 #EXTINF:-1 tvg-id="tapmad-20705" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960349431020x576.jpg" group-title="Cricket", South Africa vs England - 1st Test - England Tour of South Africa 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-21192" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17973760031020x576.jpg" group-title="Racing", Race - Grand Prix of Sharjah - Main Race - UIM F1H2O World Championship 2026
-https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20763" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974139101020x576.jpg" group-title="Football", Rayo Vallecano vs Malaga - MATCHDAY 17 - LaLiga 2026/27
+https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
 error code: 1027
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTixEQL7_mQWeOaq__wvzKV-SU9uUbVA1_F3XlwMIP2ew&s=10" group-title="🚬📺📀INDIAN MOVIES CH☁️ 🌙 🦋 ❤️",Colours Cineplex superhit
 http://live.balajibroadband.com:3500/live/1450.m3u8
@@ -270,11 +270,11 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/51fa04gmll/
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 06:50:33 PM 20-12-2026
+# last_update: 07:20:33 PM 20-12-2026
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg" group-title="Live Sports",Odisha FC vs Kerala Blasters FC - MG Indian Super League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120306/Footlive2012/ENG/master.m3u8?hdnea=exp=1797822833~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=62d832ac9537a4bf9675f0202eed873a62d40ce0053ddf1edf8283ff0c6f0769
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310189683168_ISL26_SportingClubDelhi_vs_ChurchillBrothersFC_landscape_thumb.jpg" group-title="Live Sports",Sporting Club Delhi vs Churchill Brothers FC - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120303/Footlive2012/ENG/master.m3u8?hdnea=exp=1797820998~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6e28f18843043093ee79dbc57f43e4bb423ce0700933ec8a7e15acc085fb523e
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031292/1797664549938972_AC26_womens_U19_final_SL_vs_INDIA_live_landscape_thumb.jpg" group-title="Live Sports",Sri Lanka vs India - Final - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797820998~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6e28f18843043093ee79dbc57f43e4bb423ce0700933ec8a7e15acc085fb523e
+https://sonydaimenew.akamaized.net/hls/live/2120303/Footlive2012/ENG/master.m3u8?hdnea=exp=1797822833~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=62d832ac9537a4bf9675f0202eed873a62d40ce0053ddf1edf8283ff0c6f0769
 #PLAYLIST:SonyLIV Sports Event Info
 #LAST_UPDATE:11:01 AM 11-12-2026
 #TELEGRAM:https://t.me/livesportsplay

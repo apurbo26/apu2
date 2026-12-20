@@ -1,15 +1,15 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 09:00 PM 20-12-2026
+# Last Update: 09:15 PM 20-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
 #EXTINF:-1 tvg-id="tapmad-20705" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960349431020x576.jpg" group-title="Cricket", South Africa vs England - 1st Test - England Tour of South Africa 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-20763" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974139101020x576.jpg" group-title="Football", Rayo Vallecano vs Malaga - MATCHDAY 17 - LaLiga 2026/27
-https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-21168" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17972379781020x576.jpg" group-title="Horse Riding", Qualifier Leg - London (GBR) - Race - Longines FEI Jumping WC NAL 2026/27
 https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20766" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974141121020x576.jpg" group-title="Football", Celta vs Atletico Madrid - MATCHDAY 17 - LaLiga 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
 error code: 1027
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTixEQL7_mQWeOaq__wvzKV-SU9uUbVA1_F3XlwMIP2ew&s=10" group-title="🚬📺📀INDIAN MOVIES CH☁️ 🌙 🦋 ❤️",Colours Cineplex superhit
 http://live.balajibroadband.com:3500/live/1450.m3u8

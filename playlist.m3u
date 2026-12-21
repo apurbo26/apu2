@@ -1,6 +1,6 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 07:15 PM 21-12-2026
+# Last Update: 07:30 PM 21-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
@@ -240,7 +240,7 @@ https://m3uworld4k.s.gy/awarapan2-hd.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/original//lD3J6zTbWkVtPYuSUuuBwpuKMCO.jpg" group-title="Movies",Jana Nayagan (2026)
 https://m3uworld4k.s.gy/jana-nayagan-2026.mkv
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:07:02 PM 21-12-2026
+#LAST_UPDATE:07:32 PM 21-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:1
@@ -252,7 +252,7 @@ https://m3uworld4k.s.gy/jana-nayagan-2026.mkv
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796311296672168_ISL26_MumbaiCityFC_vs_kashi_landscape_thumb.jpg" group-title="Live Sports",Mumbai City FC vs Inter Kashi - MG Indian Super League 2026-27
 https://sonydaimenew.akamaized.net/hls/live/2120302/footlive2112/ENG/master.m3u8?hdnea=exp=1797909130~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=64af81be92fd1234123dbca7b960b39b3a16c00493c0211b6d7677955171ceb0
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:07:01 PM 21-12-2026
+#LAST_UPDATE:07:31 PM 21-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:1
@@ -262,7 +262,7 @@ https://sonydaimenew.akamaized.net/hls/live/2120302/footlive2112/ENG/master.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8efde2bd4af38faa798c06bb9c0f3d19:3bc761dea31fc6cc3f4b4530020f5af3
-https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/5txbnfohr6/out/v1/6201f492e7a247d1b26e10b788eedc91/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/5txbnfohr6/out/v1/6201f492e7a247d1b26e10b788eedc91/cenc.mpd
 #PLAYLIST: IPTV-NETWORK - Playlist One
 #EXTENC: UTF-8
 # Playlist Name: IPTV-NETWORK - Playlist One

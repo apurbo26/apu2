@@ -1,9 +1,11 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 08:30 PM 21-12-2026
+# Last Update: 08:45 PM 21-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
+#EXTINF:-1 tvg-id="tapmad-17099" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17921477081020x576.jpg" group-title="Football", Al-Riyadh vs Al-Hilal - MATCHDAY 9 - Saudi Pro League 2026/27
+https://t-prod-bd.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
 error code: 1027
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTixEQL7_mQWeOaq__wvzKV-SU9uUbVA1_F3XlwMIP2ew&s=10" group-title="🚬📺📀INDIAN MOVIES CH☁️ 🌙 🦋 ❤️",Colours Cineplex superhit
 http://live.balajibroadband.com:3500/live/1450.m3u8
@@ -248,9 +250,9 @@ https://m3uworld4k.s.gy/jana-nayagan-2026.mkv
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 08:20:33 PM 21-12-2026
+# last_update: 08:50:34 PM 21-12-2026
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796311296672168_ISL26_MumbaiCityFC_vs_kashi_landscape_thumb.jpg" group-title="Live Sports",Mumbai City FC vs Inter Kashi - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120302/footlive2112/ENG/master.m3u8?hdnea=exp=1797912788~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=0acf2596e492006099f6a37c84d3b519e2b0cb7f74862ae619fe02f97b73379c
+https://sonydaimenew.akamaized.net/hls/live/2120302/footlive2112/ENG/master.m3u8?hdnea=exp=1797914634~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6948da13eccb1852b4cbd921f2b36ae3a11b02cec06be2b75bb54d775d0abea3
 #PLAYLIST:SonyLIV Sports Event Info
 #LAST_UPDATE:08:01 PM 21-12-2026
 #TELEGRAM:https://t.me/livesportsplay

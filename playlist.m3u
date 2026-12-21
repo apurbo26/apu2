@@ -1,11 +1,13 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 10:30 PM 21-12-2026
+# Last Update: 10:45 PM 21-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
 #EXTINF:-1 tvg-id="tapmad-17099" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17921477081020x576.jpg" group-title="Football", Al-Riyadh vs Al-Hilal - MATCHDAY 9 - Saudi Pro League 2026/27
 https://t-prod-bd.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-17100" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17921478821020x576.jpg" group-title="Football", Al-Ittihad vs Al-Shabab - MATCHDAY 9 - Saudi Pro League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
 error code: 1027
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTixEQL7_mQWeOaq__wvzKV-SU9uUbVA1_F3XlwMIP2ew&s=10" group-title="🚬📺📀INDIAN MOVIES CH☁️ 🌙 🦋 ❤️",Colours Cineplex superhit
 http://live.balajibroadband.com:3500/live/1450.m3u8
@@ -250,7 +252,7 @@ https://m3uworld4k.s.gy/jana-nayagan-2026.mkv
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 10:20:37 PM 21-12-2026
+# last_update: 10:50:30 PM 21-12-2026
 #PLAYLIST:SonyLIV Sports Event Info
 #LAST_UPDATE:10:31 PM 21-12-2026
 #TELEGRAM:https://t.me/livesportsplay

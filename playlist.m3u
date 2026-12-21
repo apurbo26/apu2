@@ -1,6 +1,6 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 10:15 PM 21-12-2026
+# Last Update: 10:30 PM 21-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
@@ -242,7 +242,7 @@ https://m3uworld4k.s.gy/awarapan2-hd.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/original//lD3J6zTbWkVtPYuSUuuBwpuKMCO.jpg" group-title="Movies",Jana Nayagan (2026)
 https://m3uworld4k.s.gy/jana-nayagan-2026.mkv
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:10:02 PM 21-12-2026
+#LAST_UPDATE:10:32 PM 21-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:2
@@ -252,33 +252,27 @@ https://m3uworld4k.s.gy/jana-nayagan-2026.mkv
 # owner: Md Sohanur Rahman Hady
 # last_update: 10:20:37 PM 21-12-2026
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:09:32 PM 21-12-2026
+#LAST_UPDATE:10:31 PM 21-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:3
+#LIVE_COUNT:2
 #UPCOMING_COUNT:3
-#EXTINF:-1 tvg-id="amzn1.dv.gti.ae8b2084-a720-42a6-b0d1-1da3ac7e4160" tvg-name="Mumbai City FC vs Inter Kashi - 21 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.ae8b2084-a720-42a6-b0d1-1da3ac7e4160/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Mumbai City FC vs Inter Kashi - 21 Dec 2026
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8efde2bd4af38faa798c06bb9c0f3d19:3bc761dea31fc6cc3f4b4530020f5af3
-https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/5txbnfohr6/out/v1/6201f492e7a247d1b26e10b788eedc91/cenc.mpd
 #EXTINF:-1 tvg-id="amzn1.dv.gti.66dd914e-7bae-479c-9262-1f3b4020b9f0" tvg-name="Kaun Banega Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.66dd914e-7bae-479c-9262-1f3b4020b9f0/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Kaun Banega Crorepati
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f381a19fd8f3744faa5a7719e0748dbb:0d90cea336ade77009e957c704fd286c
-https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/n2usflng9h/out/v1/8053b10271794fdc94816e2482d179d0/cenc.mpd
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/n2usflng9h/out/v1/8053b10271794fdc94816e2482d179d0/cenc.mpd
 #EXTINF:-1 tvg-id="amzn1.dv.gti.affb6da9-07f7-4e20-ace8-ea59e66de913" tvg-name="Kon Honaar Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.affb6da9-07f7-4e20-ace8-ea59e66de913/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Kon Honaar Crorepati
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8082d26a438cce35bd66a9059d61aba7:ac74fbb2d8fec118598068ecc9143a54
-https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/193ihzxaph/out/v1/99fc94b1d1bb4b85b81fc8fd6b0f63af/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/193ihzxaph/out/v1/99fc94b1d1bb4b85b81fc8fd6b0f63af/cenc.mpd
 #PLAYLIST: IPTV-NETWORK - Playlist One
 #EXTENC: UTF-8
 # Playlist Name: IPTV-NETWORK - Playlist One
-# Last Update: 02:40 PM 21-12-2026
+# Last Update: 04:33 PM 21-12-2026
 # Website: https://tapas-iptv.github.io/IPTV-Network.com/
 # Facebook Page: www.facebook.com/iptvnetworkbd
 #EXTINF:-1 tvg-name="STAR JALSHA HD (Ads Only)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👑 Admin",STAR JALSHA HD (Ads Only)

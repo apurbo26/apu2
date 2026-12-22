@@ -1,9 +1,13 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 07:00 PM 22-12-2026
+# Last Update: 07:15 PM 22-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
+#EXTINF:-1 tvg-id="tapmad-20718" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974554191020x576.jpg" group-title="Cricket", India vs Sri Lanka - 1st T20I - Sri Lanka Tour of India 2026 - Server 1
+https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20718" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974554191020x576.jpg" group-title="Cricket", India vs Sri Lanka - 1st T20I - Sri Lanka Tour of India 2026 - Server 2
+https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8
 error code: 1027
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTixEQL7_mQWeOaq__wvzKV-SU9uUbVA1_F3XlwMIP2ew&s=10" group-title="🚬📺📀INDIAN MOVIES CH☁️ 🌙 🦋 ❤️",Colours Cineplex superhit
 http://live.balajibroadband.com:3500/live/1450.m3u8
@@ -266,9 +270,11 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapix
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 06:50:45 PM 22-12-2026
+# last_update: 07:20:36 PM 22-12-2026
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318603351168_ISL26_BengaluruFC_vs_punjabFC_landscape_thumb.jpg" group-title="Live Sports",Bengaluru FC vs Punjab FC - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120299/footlive2212/ENG/master.m3u8?hdnea=exp=1797993769~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=2fa40265f38928c2bd56b07857cc392324ec742a034ae8f1e1675004ddfc46f2
+https://sonydaimenew.akamaized.net/hls/live/2120299/footlive2212/ENG/master.m3u8?hdnea=exp=1797995636~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=cfc2acfa6bcbc81241d852c638f178c7defe3a4aaf16953e518e039569c188c7
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318935035168_ISL26_FCGoa_vs_MohunBaganSG_landscape_thumb.jpg" group-title="Live Sports",FC Goa vs Mohun Bagan Super Giant - MG Indian Super League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120303/footlive2212/ENG/master.m3u8?hdnea=exp=1797995636~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=cfc2acfa6bcbc81241d852c638f178c7defe3a4aaf16953e518e039569c188c7
 #PLAYLIST:SonyLIV Sports Event Info
 #LAST_UPDATE:07:01 PM 22-12-2026
 #TELEGRAM:https://t.me/livesportsplay

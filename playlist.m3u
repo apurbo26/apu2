@@ -1,6 +1,6 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 06:45 AM 23-12-2026
+# Last Update: 07:00 AM 23-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
@@ -389,10 +389,10 @@ https://m3uworld4k.s.gy/awarapan2-hd.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/original//lD3J6zTbWkVtPYuSUuuBwpuKMCO.jpg" group-title="Movies",Jana Nayagan (2026)
 https://m3uworld4k.s.gy/jana-nayagan-2026.mkv
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:06:32 AM 23-12-2026
+#LAST_UPDATE:07:02 AM 23-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:1
+#LIVE_COUNT:3
 #UPCOMING_COUNT:0
 #EXTINF:-1 tvg-id="B0HW4KT8KB" tvg-name="South Florida vs. Charleston" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d5d255c7-e5a1-4237-9b80-521c8b78d66f/3/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="Prime Video Sports",South Florida vs. Charleston
 #KODIPROP:inputstream=inputstream.adaptive
@@ -400,6 +400,12 @@ https://m3uworld4k.s.gy/jana-nayagan-2026.mkv
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd
+#EXTINF:-1 tvg-id="B0HW1T6BMV" tvg-name="LOVB Miami at LOVB Minnesota" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.49f7c7c6-bad4-40cf-901f-ac7f265f66b1/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",LOVB Miami at LOVB Minnesota
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
@@ -407,7 +413,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495556818945_NZ-W_vs_BAN-W_3rd-ODI_live_landscape_thumb.jpg" group-title="Live Sports",3rd ODI - Bangladesh Women's Tour of New Zealand 2026
 https://sonydaimenew.akamaized.net/hls/live/2120307/criclive2212/ENG/master.m3u8?hdnea=exp=1798037054~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=81fe47bd31da94906d7e4d4a1e4818a29f9fbe60a6e28aef3eb22dc4f0d41466
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:06:31 AM 23-12-2026
+#LAST_UPDATE:07:01 AM 23-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:1
@@ -417,7 +423,7 @@ https://sonydaimenew.akamaized.net/hls/live/2120307/criclive2212/ENG/master.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=728e8be7d3992774a0e9a750ebdc8d25:d9e0147519e69f5c2f6f2c95c9a692f8
-https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/auyra4hogh/out/v1/8a65ca4206e84347882b0c14e59e1448/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/auyra4hogh/out/v1/8a65ca4206e84347882b0c14e59e1448/cenc.mpd
 #PLAYLIST: IPTV-NETWORK - Playlist One
 #EXTENC: UTF-8
 # Playlist Name: IPTV-NETWORK - Playlist One

@@ -1,6 +1,6 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 08:00 PM 24-12-2026
+# Last Update: 08:15 PM 24-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
@@ -253,22 +253,10 @@ https://m3uworld4k.s.gy/jana-nayagan-2026.mkv
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0715129714edf048e953ce89d53f53db:ebbd9f709f4748b8e21a947098f54e5f
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc.mpd
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
-"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-<head>
-<title>503 Backend.max_conn reached</title>
-</head>
-<body>
-<h1>Error 503 Backend.max_conn reached</h1>
-<p>Backend.max_conn reached</p>
-<h3>Error 54113</h3>
-<p>Details: cache-bur-kbur8200166-BUR 1798121727 4029738461</p>
-<hr>
-<p>Varnish cache server</p>
-</body>
-</html>
+# name: SonyLiv Matches Full Data
+# telegram: https://t.me/livesportsplay
+# owner: Md Sohanur Rahman Hady
+# last_update: 08:20:35 PM 24-12-2026
 #PLAYLIST:SonyLIV Sports Event Info
 #LAST_UPDATE:08:01 PM 24-12-2026
 #TELEGRAM:https://t.me/livesportsplay

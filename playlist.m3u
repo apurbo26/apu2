@@ -1,10 +1,25 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 03:15 AM 25-12-2026
+# Last Update: 03:30 AM 25-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
-error code: 1027
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+<head>
+<title>503 Backend.max_conn reached</title>
+</head>
+<body>
+<h1>Error 503 Backend.max_conn reached</h1>
+<p>Backend.max_conn reached</p>
+<h3>Error 54113</h3>
+<p>Details: cache-hhr-khhr2060054-HHR 1798148721 488925014</p>
+<hr>
+<p>Varnish cache server</p>
+</body>
+</html>
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTixEQL7_mQWeOaq__wvzKV-SU9uUbVA1_F3XlwMIP2ew&s=10" group-title="🚬📺📀INDIAN MOVIES CH☁️ 🌙 🦋 ❤️",Colours Cineplex superhit
 http://live.balajibroadband.com:3500/live/1450.m3u8
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/30e39fbb06e4afabaca332226f910365.png" group-title="🚬📺📀INDIAN MOVIES CH☁️ 🌙 🦋 ❤️",Sony max hd
@@ -239,18 +254,28 @@ https://m3uworld4k.s.gy/awarapan2-hindi.mkv
 https://m3uworld4k.s.gy/awarapan2-hd.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/original//lD3J6zTbWkVtPYuSUuuBwpuKMCO.jpg" group-title="Movies",Jana Nayagan (2026)
 https://m3uworld4k.s.gy/jana-nayagan-2026.mkv
-#PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:03:02 AM 25-12-2026
-#TELEGRAM:https://t.me/livesportsplay
-#OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:0
-#UPCOMING_COUNT:0
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+<head>
+<title>503 Backend.max_conn reached</title>
+</head>
+<body>
+<h1>Error 503 Backend.max_conn reached</h1>
+<p>Backend.max_conn reached</p>
+<h3>Error 54113</h3>
+<p>Details: cache-bur-kbur8200142-BUR 1798148722 2442909196</p>
+<hr>
+<p>Varnish cache server</p>
+</body>
+</html>
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
 # last_update: 03:20:35 AM 25-12-2026
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:02:31 AM 25-12-2026
+#LAST_UPDATE:03:31 AM 25-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:0

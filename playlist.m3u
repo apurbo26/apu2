@@ -1,6 +1,6 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 03:00 AM 26-12-2026
+# Last Update: 03:15 AM 26-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
@@ -239,42 +239,22 @@ https://m3uworld4k.s.gy/awarapan2-hindi.mkv
 https://m3uworld4k.s.gy/awarapan2-hd.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/original//lD3J6zTbWkVtPYuSUuuBwpuKMCO.jpg" group-title="Movies",Jana Nayagan (2026)
 https://m3uworld4k.s.gy/jana-nayagan-2026.mkv
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
-"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-<head>
-<title>503 Backend.max_conn reached</title>
-</head>
-<body>
-<h1>Error 503 Backend.max_conn reached</h1>
-<p>Backend.max_conn reached</p>
-<h3>Error 54113</h3>
-<p>Details: cache-hhr-khhr2060050-HHR 1798233323 1861657015</p>
-<hr>
-<p>Varnish cache server</p>
-</body>
-</html>
+#PLAYLIST:Prime Video Free Sports
+#LAST_UPDATE:03:02 AM 26-12-2026
+#TELEGRAM:https://t.me/livesportsplay
+#OWNER:Md Sohanur Rahman Hady
+#LIVE_COUNT:0
+#UPCOMING_COUNT:0
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 02:50:34 AM 26-12-2026
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
-"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-<head>
-<title>503 Backend.max_conn reached</title>
-</head>
-<body>
-<h1>Error 503 Backend.max_conn reached</h1>
-<p>Backend.max_conn reached</p>
-<h3>Error 54113</h3>
-<p>Details: cache-bur-kbur8200067-BUR 1798233323 2049512616</p>
-<hr>
-<p>Varnish cache server</p>
-</body>
-</html>
+# last_update: 03:20:36 AM 26-12-2026
+#PLAYLIST:SonyLIV Sports Event Info
+#LAST_UPDATE:03:01 AM 26-12-2026
+#TELEGRAM:https://t.me/livesportsplay
+#OWNER:Md Sohanur Rahman Hady
+#LIVE_COUNT:0
+#UPCOMING_COUNT:7
 #PLAYLIST: IPTV-NETWORK - Playlist One
 #EXTENC: UTF-8
 # Playlist Name: IPTV-NETWORK - Playlist One

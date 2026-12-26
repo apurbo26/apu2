@@ -1,11 +1,11 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 12:30 PM 26-12-2026
+# Last Update: 12:45 PM 26-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
-#EXTINF:-1 tvg-id="tapmad-20713" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17979320121020x576.jpg" group-title="Cricket", Australia vs New Zealand - 3rd Test - New Zealand Tour of Australia 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20826" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17979314621020x576.jpg" group-title="Cricket", Sydney Sixers vs Brisbane Heat - Group Stage - Big Bash League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 #EXTINF:-1 tvg-id="Xi_Ga5oBNnOkwJLWkhKP" tvg-name="Somoy TV" tvg-logo="https://assets-prod.services.toffeelive.com/Xi_Ga5oBNnOkwJLWkhKP/posters/ef2899d5-1ae0-4fee-aee5-45f9b0b3ba80.png" group-title="Toffee",Somoy TV
 https://prod-linear-media.toffeelive.com/cdn/live/somoy_tv/playlist.m3u8?edge-cache-token=Expires=1798270226~Starts=1798266626~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=XbIL4z29N79Vp_8rMwzwc_alnhknjaVRgUCEjYmhn8eXajCKPiQdROLNvC8i_VgrkfSIJjwGIaKPxsOxYvGbAA
 #EXTINF:-1 tvg-id="kK2aX5UBrjBfS2_RBcKf" tvg-name="Zee Bangla" tvg-logo="https://assets-prod.services.toffeelive.com/kK2aX5UBrjBfS2_RBcKf/posters/ba5dd8dc-4f87-414a-b57f-c9ecdeda5253.png" group-title="Toffee",Zee Bangla
@@ -396,38 +396,16 @@ https://m3uworld4k.s.gy/jana-nayagan-2026.mkv
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:0
 #UPCOMING_COUNT:0
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
-"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-<head>
-<title>503 Backend.max_conn reached</title>
-</head>
-<body>
-<h1>Error 503 Backend.max_conn reached</h1>
-<p>Backend.max_conn reached</p>
-<h3>Error 54113</h3>
-<p>Details: cache-bur-kbur8200166-BUR 1798267522 3011227563</p>
-<hr>
-<p>Varnish cache server</p>
-</body>
-</html>
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
-"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-<head>
-<title>503 Backend.max_conn reached</title>
-</head>
-<body>
-<h1>Error 503 Backend.max_conn reached</h1>
-<p>Backend.max_conn reached</p>
-<h3>Error 54113</h3>
-<p>Details: cache-bur-kbur8200067-BUR 1798267522 2533746399</p>
-<hr>
-<p>Varnish cache server</p>
-</body>
-</html>
+# name: SonyLiv Matches Full Data
+# telegram: https://t.me/livesportsplay
+# owner: Md Sohanur Rahman Hady
+# last_update: 12:50:49 PM 26-12-2026
+#PLAYLIST:SonyLIV Sports Event Info
+#LAST_UPDATE:12:01 PM 26-12-2026
+#TELEGRAM:https://t.me/livesportsplay
+#OWNER:Md Sohanur Rahman Hady
+#LIVE_COUNT:0
+#UPCOMING_COUNT:7
 #PLAYLIST: IPTV-NETWORK - Playlist One
 #EXTENC: UTF-8
 # Playlist Name: IPTV-NETWORK - Playlist One

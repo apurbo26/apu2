@@ -1,6 +1,6 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 10:00 PM 27-12-2026
+# Last Update: 10:15 PM 27-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
@@ -8,8 +8,6 @@
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20720" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974555571020x576.jpg" group-title="Cricket", India vs Sri Lanka - 3rd T20I - Sri Lanka Tour of India 2026 - Server 2
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-20706" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960351401020x576.jpg" group-title="Cricket", South Africa vs England - 2nd Test - England Tour of South Africa 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-18738" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17924891771020x576.jpg" group-title="Football", Al Nassr Club (KSA) vs Al Wasl FC (UAE) - MATCHDAY 3 - AFC Champions League Elite 2026/27
 https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
 error code: 1027
@@ -248,7 +246,7 @@ https://m3uworld4k.s.gy/awarapan2-hd.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/original//lD3J6zTbWkVtPYuSUuuBwpuKMCO.jpg" group-title="Movies",Jana Nayagan (2026)
 https://m3uworld4k.s.gy/jana-nayagan-2026.mkv
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:11:24 AM 27-12-2026
+#LAST_UPDATE:10:18 PM 27-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:0
@@ -256,27 +254,17 @@ https://m3uworld4k.s.gy/jana-nayagan-2026.mkv
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 09:50:39 PM 27-12-2026
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
-"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-<head>
-<title>503 Backend.max_conn reached</title>
-</head>
-<body>
-<h1>Error 503 Backend.max_conn reached</h1>
-<p>Backend.max_conn reached</p>
-<h3>Error 54113</h3>
-<p>Details: cache-bur-kbur8200067-BUR 1798388126 3830820304</p>
-<hr>
-<p>Varnish cache server</p>
-</body>
-</html>
+# last_update: 10:20:46 PM 27-12-2026
+#PLAYLIST:SonyLIV Sports Event Info
+#LAST_UPDATE:09:37 PM 27-12-2026
+#TELEGRAM:https://t.me/livesportsplay
+#OWNER:Md Sohanur Rahman Hady
+#LIVE_COUNT:2
+#UPCOMING_COUNT:2
 #PLAYLIST: IPTV-NETWORK - Playlist One
 #EXTENC: UTF-8
 # Playlist Name: IPTV-NETWORK - Playlist One
-# Last Update: 02:23 PM 27-12-2026
+# Last Update: 04:23 PM 27-12-2026
 # Website: https://tapas-iptv.github.io/IPTV-Network.com/
 # Facebook Page: www.facebook.com/iptvnetworkbd
 #EXTINF:-1 tvg-name="STAR JALSHA HD (Ads Only)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👑 Admin",STAR JALSHA HD (Ads Only)

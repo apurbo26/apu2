@@ -1,6 +1,6 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 05:45 PM 27-12-2026
+# Last Update: 06:00 PM 27-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
@@ -8,7 +8,22 @@
 https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20828" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17979345661020x576.jpg" group-title="Cricket", Sydney Thunder vs Melbourne Renegades - Group Stage - Big Bash League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
-error code: 1027
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+<head>
+<title>503 Backend.max_conn reached</title>
+</head>
+<body>
+<h1>Error 503 Backend.max_conn reached</h1>
+<p>Backend.max_conn reached</p>
+<h3>Error 54113</h3>
+<p>Details: cache-bur-kbur8200127-BUR 1798373720 4132607497</p>
+<hr>
+<p>Varnish cache server</p>
+</body>
+</html>
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTixEQL7_mQWeOaq__wvzKV-SU9uUbVA1_F3XlwMIP2ew&s=10" group-title="🚬📺📀INDIAN MOVIES CH☁️ 🌙 🦋 ❤️",Colours Cineplex superhit
 http://live.balajibroadband.com:3500/live/1450.m3u8
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/30e39fbb06e4afabaca332226f910365.png" group-title="🚬📺📀INDIAN MOVIES CH☁️ 🌙 🦋 ❤️",Sony max hd
@@ -243,12 +258,22 @@ https://m3uworld4k.s.gy/awarapan2-hindi.mkv
 https://m3uworld4k.s.gy/awarapan2-hd.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/original//lD3J6zTbWkVtPYuSUuuBwpuKMCO.jpg" group-title="Movies",Jana Nayagan (2026)
 https://m3uworld4k.s.gy/jana-nayagan-2026.mkv
-#PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:11:24 AM 27-12-2026
-#TELEGRAM:https://t.me/livesportsplay
-#OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:0
-#UPCOMING_COUNT:0
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+<head>
+<title>503 Backend.max_conn reached</title>
+</head>
+<body>
+<h1>Error 503 Backend.max_conn reached</h1>
+<p>Backend.max_conn reached</p>
+<h3>Error 54113</h3>
+<p>Details: cache-hhr-khhr2060050-HHR 1798373721 1464065988</p>
+<hr>
+<p>Varnish cache server</p>
+</body>
+</html>
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady

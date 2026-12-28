@@ -1,11 +1,9 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 10:15 PM 28-12-2026
+# Last Update: 10:30 PM 28-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
-#EXTINF:-1 tvg-id="tapmad-20706" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960351401020x576.jpg" group-title="Cricket", South Africa vs England - 2nd Test - England Tour of South Africa 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 error code: 1027
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTixEQL7_mQWeOaq__wvzKV-SU9uUbVA1_F3XlwMIP2ew&s=10" group-title="🚬📺📀INDIAN MOVIES CH☁️ 🌙 🦋 ❤️",Colours Cineplex superhit
 http://live.balajibroadband.com:3500/live/1450.m3u8
@@ -260,7 +258,7 @@ https://m3uworld4k.s.gy/jana-nayagan-2026.mkv
 #PLAYLIST: IPTV-NETWORK - Playlist One
 #EXTENC: UTF-8
 # Playlist Name: IPTV-NETWORK - Playlist One
-# Last Update: 02:42 PM 28-12-2026
+# Last Update: 04:38 PM 28-12-2026
 # Website: https://tapas-iptv.github.io/IPTV-Network.com/
 # Facebook Page: www.facebook.com/iptvnetworkbd
 #EXTINF:-1 tvg-name="STAR JALSHA HD (Ads Only)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👑 Admin",STAR JALSHA HD (Ads Only)
@@ -524,7 +522,7 @@ https://cdn.pishow.tv/ott/live/385/master.m3u8
 #EXTINF:-1 tvg-name="PBS Kids" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",PBS Kids
 https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
 #EXTINF:-1 tvg-name="BTV CTG" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",BTV CTG
-http://85.11.189.178:8080/bTV/index.m3u8
+https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgn/index.m3u8
 #EXTINF:-1 tvg-name="BTV National" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",BTV National
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
 #EXTINF:-1 tvg-name="Channel I" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",Channel I

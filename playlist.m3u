@@ -1,6 +1,6 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 02:15 PM 29-12-2026
+# Last Update: 02:30 PM 29-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
@@ -10,6 +10,12 @@ https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc0642156
 https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20830" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17980136091020x576.jpg" group-title="Cricket", Hobart Hurricanes vs Melbourne Stars - Group Stage - Big Bash League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20411" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17984493321020x576.jpg" group-title="Football", City Club vs Dhaka Wanderers Club - MATCHDAY 10 - Federation Cup 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20410" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17984492661020x576.jpg" group-title="Football", Bangladesh Police FC vs Arambagh Krira Shangha - MATCHDAY 10 - Federation Cup 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20409" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17984491871020x576.jpg" group-title="Football", Bashundhara Kings vs PWD Sports Club - MATCHDAY 10 - Federation Cup 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8
 #EXTINF:-1 tvg-id="Xi_Ga5oBNnOkwJLWkhKP" tvg-name="Somoy TV" tvg-logo="https://assets-prod.services.toffeelive.com/Xi_Ga5oBNnOkwJLWkhKP/posters/ef2899d5-1ae0-4fee-aee5-45f9b0b3ba80.png" group-title="Toffee",Somoy TV
 https://prod-linear-media.toffeelive.com/cdn/live/somoy_tv/playlist.m3u8?edge-cache-token=Expires=1798534829~Starts=1798531229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=0exaPZYo6_I6BXWLZI67QkrH_FmKR0fgkV004eUugh9goxx5ZlpM3ey1I-fmIOj-9Xrvzo4c744ouOX9FXC0DA
 #EXTINF:-1 tvg-id="kK2aX5UBrjBfS2_RBcKf" tvg-name="Zee Bangla" tvg-logo="https://assets-prod.services.toffeelive.com/kK2aX5UBrjBfS2_RBcKf/posters/ba5dd8dc-4f87-414a-b57f-c9ecdeda5253.png" group-title="Toffee",Zee Bangla
@@ -403,7 +409,7 @@ https://m3uworld4k.s.gy/jana-nayagan-2026.mkv
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 01:50:36 PM 29-12-2026
+# last_update: 02:44:36 PM 29-12-2026
 #PLAYLIST:SonyLIV Sports Event Info
 #LAST_UPDATE:09:37 PM 27-12-2026
 #TELEGRAM:https://t.me/livesportsplay
@@ -413,7 +419,7 @@ https://m3uworld4k.s.gy/jana-nayagan-2026.mkv
 #PLAYLIST: IPTV-NETWORK - Playlist One
 #EXTENC: UTF-8
 # Playlist Name: IPTV-NETWORK - Playlist One
-# Last Update: 06:59 AM 29-12-2026
+# Last Update: 08:42 AM 29-12-2026
 # Website: https://tapas-iptv.github.io/IPTV-Network.com/
 # Facebook Page: www.facebook.com/iptvnetworkbd
 #EXTINF:-1 tvg-name="STAR JALSHA HD (Ads Only)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👑 Admin",STAR JALSHA HD (Ads Only)
@@ -513,7 +519,7 @@ http://premiumtvs.space/live/YqXTywueEV/damp2purchase/397.ts
 #EXTINF:-1 tvg-name="Channel 9 HD" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",Channel 9 HD
 https://drk6xq0vhn.gpcdn.net/hls/channel_9.m3u8
 #EXTINF:-1 tvg-name="SRK TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",SRK TV
-https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
+https://srktv.net/srktvhls/cdnlive_srktv.m3u8
 #EXTINF:-1 tvg-name="Drama 24" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",Drama 24
 https://vods2.aynaott.com/gseriesDrama/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="ENT | Dangal TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",ENT | Dangal TV

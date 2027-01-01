@@ -1,6 +1,6 @@
 #EXTM3U
 # Playlist Name: Tapmad bd
-# Last Update: 02:00 PM 01-01-2027
+# Last Update: 02:15 PM 01-01-2027
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
@@ -14,6 +14,8 @@ https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea
 https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-21391" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17987163871020x576.jpg" group-title="Football", Bangladesh Police FC vs Bashundhara Kings - Round 11 - Bangladesh Football League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-21390" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17987163191020x576.jpg" group-title="Football", Fakirerpool Young Mens Club vs Chattogram City FC - Round 11 - Bangladesh Football League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8
 #EXTINF:-1 tvg-id="Xi_Ga5oBNnOkwJLWkhKP" tvg-name="Somoy TV" tvg-logo="https://assets-prod.services.toffeelive.com/Xi_Ga5oBNnOkwJLWkhKP/posters/ef2899d5-1ae0-4fee-aee5-45f9b0b3ba80.png" group-title="Toffee",Somoy TV
 https://prod-linear-media.toffeelive.com/cdn/live/somoy_tv/playlist.m3u8?edge-cache-token=Expires=1798794026~Starts=1798790426~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Xik-MgmOZNVW_AEZmsPdyTREejvvj-C7zdpgIs4c9kOmTWc-6K-ffhNc081-SqD3iII448cFDnvlv2jvuTu0AA
 #EXTINF:-1 tvg-id="kK2aX5UBrjBfS2_RBcKf" tvg-name="Zee Bangla" tvg-logo="https://assets-prod.services.toffeelive.com/kK2aX5UBrjBfS2_RBcKf/posters/ba5dd8dc-4f87-414a-b57f-c9ecdeda5253.png" group-title="Toffee",Zee Bangla
@@ -407,9 +409,9 @@ https://m3uworld4k.s.gy/jana-nayagan-2026.mkv
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 01:50:29 PM 01-01-2027
+# last_update: 02:20:33 PM 01-01-2027
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031652/1798708025713107_United_Cup_2027_day1_landscape_thumb.jpg" group-title="Live Sports",Day 1 - United Cup 2027
-https://sonydaimenew.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/master.m3u8?hdnea=exp=1798839828~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=7cd8baf857dcd12731cbf5b6966e26677dc37bf0b706b89326a5bd0206657c97
+https://sonydaimenew.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/master.m3u8?hdnea=exp=1798841633~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b7df375242bad3eb31690690afbd043b80f4b32045b523c9967d2474d55486e1
 #PLAYLIST:SonyLIV Sports Event Info
 #LAST_UPDATE:09:37 PM 27-12-2026
 #TELEGRAM:https://t.me/livesportsplay
